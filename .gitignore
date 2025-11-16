@@ -1,0 +1,24 @@
+# Binaries for programs and plugins
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Test binary
+*.test
+
+# Output of `go list -f '{{ .Target }}'`
+/bin/
+
+# Vendor directory
+/vendor/
+
+# Editor directories
+.vscode/
+.idea/
+
+# Go workspace file
+go.work
+
+# Coverage
+coverage.out
